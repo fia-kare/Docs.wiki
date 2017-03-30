@@ -9,6 +9,28 @@
 | http://nhn.no/identity/claims/securitylevel | nhn.identity.security_level | 3 | Definert i eller iht. identitetstilbyder |
 | http://nhn.no/hpr/claims/hprnumber | nhn.hpr.hpr_number | 181000001 | |
 | http://nhn.no/hpr/claims/profession | nhn.hpr.profession | AU | |
-| http://nhn.no/hpr/claims/authorization | nhn.hpr.authorization | 1 | |
-| http://nhn.no/hpr/claims/speciality | nhn.hpr.speciality | | |
-| http://nhn.no/hpr/claims/requisitionright | nhn.hpr.requsition_right | | |
+| http://nhn.no/hpr/claims/authorization | nhn.hpr.authorization | | JSON-struktur |
+
+### authorization
+
+```json
+{
+  "profession": "LE",
+  "authorization": {
+    "value": "1",
+    "description": "Autorisasjon"
+  },
+  "requisition_rights": [
+    {
+  	"value": "1",
+  	"description": "Full rekvisisjonsrett"
+    }
+  ],
+  "specialities": [
+    {
+  	"Value": "1",
+  	"Description": "Allmennmedisin"
+    }
+  ]
+}
+```
